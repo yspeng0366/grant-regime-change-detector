@@ -1,0 +1,7 @@
+# Example configuration only — every value below is illustrative,
+# not a recommendation for any real provider or account.
+min_history: 3              # example: periods needed before judging
+discontinued_streak: 3      # example: consecutive flag-without-receipt
+                            # periods before suspecting discontinuation
+amount_tolerance_ratio: 0.05  # example: 5% deviation counts as changed
+period_granularity: month   # example: day | week | month (caller-defined)
